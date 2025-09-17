@@ -1,0 +1,28 @@
+<h1>Angular Pipes Demo</h1>
+
+<!-- Built-in Pipes -->
+<p><b>Original message:</b> {{ message }}</p>
+<p><b>Uppercase pipe:</b> {{ message | uppercase }}</p>
+<p><b>Date pipe:</b> {{ today | date:'fullDate' }}</p>
+<p><b>Currency pipe:</b> {{ price | currency:'INR' }}</p>
+<p><b>Percent pipe:</b> {{ percentValue | percent }}</p>
+
+<hr>
+
+<!-- Custom Pipe -->
+<p><b>Original title:</b> {{ title }}</p>
+<p><b>Reversed title (custom pipe):</b> {{ title | reverse }}</p>
+
+<hr>
+
+<!-- Async Pipe -->
+<p><b>Async Pipe (wait 2 sec):</b> {{ data | async }}</p>
+
+<hr>
+
+<!-- NgFor with Pipes -->
+<ul>
+  <li *ngFor="let item of items">
+    {{ item | uppercase }}
+  </li>
+</ul>
